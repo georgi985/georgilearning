@@ -11,6 +11,7 @@ CATEGORIES.push(
 );
 CATALOG.push(
   {id:"iso27001-li", cat:"cyber", title:"ISO/IEC 27001 Lead Implementer", org:"PECB", domain:"Management de la sécurité (SMSI)", kind:"QCM sur scénarios", en:{domain:"Information security management (ISMS)", kind:"Scenario-based multiple choice"}},
+  {id:"iso27001-la", cat:"cyber", title:"ISO/IEC 27001 Lead Auditor", org:"PECB", domain:"Audit de SMSI (ISO 19011, ISO/IEC 17021-1)", kind:"QCM sur scénarios d'audit", en:{domain:"ISMS auditing (ISO 19011, ISO/IEC 17021-1)", kind:"Scenario-based multiple choice (audit)"}},
   {id:"secplus", cat:"cyber", title:"CompTIA Security+ (V8, SY0-801)", org:"CompTIA", domain:"Fondamentaux cybersécurité", kind:"QCM + questions de performance", en:{domain:"Cybersecurity fundamentals", kind:"Multiple choice + performance-based"}},
   {id:"oscp", cat:"cyber", title:"OSCP et OSCP+ (PEN-200)", org:"OffSec", domain:"Test d'intrusion", kind:"Examen pratique en laboratoire", en:{title:"OSCP and OSCP+ (PEN-200)", domain:"Penetration testing", kind:"Hands-on lab exam"}},
   {id:"cisa", cat:"cyber", title:"CISA", org:"ISACA", domain:"Audit des systèmes d'information", kind:"QCM", en:{domain:"Information systems audit", kind:"Multiple choice"}},

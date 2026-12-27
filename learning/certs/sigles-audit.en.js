@@ -35,5 +35,6 @@ SIGEN([
 ["DRH / RH","Direction des ressources humaines / Ressources humaines (French for HR department / Human Resources)","The department that manages staff. It plays a key role in security (joiners, leavers, sanctions).","HR tells the IT department on an employee's last day so their accounts can be disabled.","HR"],
 ["DG","Directeur général (French for Chief Executive Officer, CEO)","The company's top executive.","The CEO signs the information security policy.","CEO"],
 ["PME","Petite et moyenne entreprise (French for small and medium-sized enterprise, SME)","A company of limited size, often with few IT resources.","A freight forwarding SME with 40 employees and a single IT person.","SME"],
-["IIA","Institute of Internal Auditors","The international internal audit organization. It awards the CIA certification and publishes the internal audit standards.","The IIA's Global Internal Audit Standards."]
+["IIA","Institute of Internal Auditors","The international internal audit organization. It awards the CIA certification and publishes the internal audit standards.","The IIA's Global Internal Audit Standards."],
+["IAF","International Accreditation Forum","The worldwide association of accreditation bodies. Its mutual recognition arrangements mean a certificate accredited in one country is recognized in others; it also publishes mandatory documents (IAF MD) for certification bodies.","IAF MD 4 governs audits carried out remotely using video-conferencing tools."]
 ]);

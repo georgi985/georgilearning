@@ -36,4 +36,5 @@ SIG("Audit, normes, organismes et certifications", [
 ["DG","Directeur général","Plus haut dirigeant exécutif de l'entreprise.","Le DG signe la politique de sécurité de l'information."],
 ["PME","Petite et moyenne entreprise","Entreprise de taille limitée, souvent avec peu de ressources informatiques.","Une PME de transit avec 40 salariés et un seul informaticien."],
 ["IIA","Institute of Internal Auditors (Institut des auditeurs internes)","Organisation internationale de l'audit interne. Elle délivre la certification CIA et publie les normes d'audit interne.","Les normes mondiales d'audit interne de l'IIA."],
+["IAF","International Accreditation Forum (forum international de l'accréditation)","Association mondiale des organismes d'accréditation. Ses accords de reconnaissance mutuelle font qu'un certificat accrédité dans un pays est reconnu dans les autres ; elle publie aussi des documents obligatoires (IAF MD) pour les organismes de certification.","Le document IAF MD 4 encadre les audits réalisés à distance avec des outils de visioconférence."],
 ]);
