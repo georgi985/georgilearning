@@ -16,7 +16,7 @@ const T = {
     m:[
       ["cv","CV","Parcours, compétences et certifications, en français et en anglais.",""],
       ["services","Compétences et services","Ce que je sais faire et ce que je propose : audit IT, ISO 27001, surveillance de sécurité avec Wazuh, formation.",""],
-      ["learning","Learning","Cours et QCM corrigés : ISO 27001 Lead Implementer, Security+, CISA, CISM, CISSP. Tous les cours et QCM existent en français et en anglais.",""],
+      ["learning","Learning","Cours et QCM corrigés : ISO 27001 Lead Implementer, Security+, CISA, CISM, CISSP, OSCP et OSCP+. Tous les cours et QCM existent en français et en anglais.",""],
       ["outils","Outils","Calculatrice de risque (ALE) et glossaire bilingue de l'audit et de la sécurité.",""],
       ["contact","Contact","Me joindre pour une mission d'audit, un accompagnement ISO 27001 ou une formation.",""],
       [null,"Portfolio d'audit","Cas d'audit anonymisés : contexte, démarche, constats et recommandations.","soon"],
@@ -46,7 +46,7 @@ const T = {
     m:[
       ["cv","Resume","Background, skills and certifications, in English and French.",""],
       ["services","Skills and services","What I do and what I offer: IT audit, ISO 27001, security monitoring with Wazuh, training.",""],
-      ["learning","Learning","Courses and practice questions: ISO 27001 Lead Implementer, Security+, CISA, CISM, CISSP. All courses and practice questions are available in English and French.",""],
+      ["learning","Learning","Courses and practice questions: ISO 27001 Lead Implementer, Security+, CISA, CISM, CISSP, OSCP and OSCP+. All courses and practice questions are available in English and French.",""],
       ["outils","Tools","Risk calculator (ALE) and bilingual audit and security glossary.",""],
       ["contact","Contact","Reach me for an audit engagement, ISO 27001 support or training.",""],
       [null,"Audit portfolio","Anonymized audit cases: context, approach, findings and recommendations.","soon"],

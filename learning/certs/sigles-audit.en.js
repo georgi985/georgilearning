@@ -21,7 +21,7 @@ SIGEN([
 ["CISSP","Certified Information Systems Security Professional","An ISC2 certification covering 8 security domains, with the mindset of an adviser to management.","Aimed at experienced security architects and managers."],
 ["ISC2","International Information System Security Certification Consortium","The body that awards the CISSP and other security certifications.","To keep the CISSP, you must report continuing education credits to ISC2."],
 ["PECB","Professional Evaluation and Certification Board","A body that trains and certifies on ISO standards (Lead Implementer, Lead Auditor).","PECB ISO/IEC 27001 Lead Implementer certification."],
-["OSCP","Offensive Security Certified Professional","A hands-on penetration testing certification: the exam consists of compromising machines in an authorized lab.","Aimed at penetration testers."],
+["OSCP","Offensive Security Certified Professional","A hands-on penetration testing certification: the exam consists of compromising machines in an authorized lab.","Aimed at penetration testers. Since November 2024 the same exam also grants OSCP+, valid for 3 years."],
 ["CPE","Continuing Professional Education","Training hours you must report to keep a certification.","CISA: at least 20 CPE per year and 120 over 3 years."],
 ["QCM","Questionnaire à choix multiples (French for multiple-choice questions, MCQ)","A question with several options, one or more of which are correct.","The CISA, CISM and Security+ exams are mostly multiple-choice.","MCQ"],
 ["PBQ","Performance-Based Question","A hands-on Security+ question: drag and drop, configure, analyse logs.","Placing the right devices in a network diagram."],

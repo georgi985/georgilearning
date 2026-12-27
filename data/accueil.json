@@ -143,7 +143,7 @@
       },
       "campus": {
         "titre": "Campus de formation bilingue",
-        "texte": "Des cours pas à pas, en français et en anglais : ISO 27001, Security+, CISA, CISM, CISSP, comptabilité, finance et 6 secteurs, avec QCM corrigés et programmes de travail ITAC.",
+        "texte": "Des cours pas à pas, en français et en anglais : ISO 27001, Security+, CISA, CISM, CISSP, OSCP et OSCP+, comptabilité, finance et 6 secteurs, avec QCM corrigés et programmes de travail ITAC.",
         "points": [
           "13 cours",
           "QCM expliqués",
@@ -313,7 +313,7 @@
       },
       "campus": {
         "titre": "A bilingual learning campus",
-        "texte": "Step-by-step courses in English and French: ISO 27001, Security+, CISA, CISM, CISSP, accounting, finance and 6 sectors, with explained quizzes and ITAC work programs.",
+        "texte": "Step-by-step courses in English and French: ISO 27001, Security+, CISA, CISM, CISSP, OSCP and OSCP+, accounting, finance and 6 sectors, with explained quizzes and ITAC work programs.",
         "points": [
           "13 courses",
           "Explained quizzes",
