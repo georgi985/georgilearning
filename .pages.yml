@@ -638,6 +638,12 @@ content:
     - name: labo_note
       label: Note sous les labs
       type: text
+    - name: labo_pdf
+      label: Cahier de labs (PDF)
+      type: file
+    - name: labo_bouton
+      label: Bouton « Télécharger le cahier »
+      type: string
     - name: appel_titre
       label: Titre de l'appel à l'action
       type: string
@@ -740,6 +746,12 @@ content:
     - name: labo_note
       label: Note sous les labs
       type: text
+    - name: labo_pdf
+      label: Cahier de labs (PDF)
+      type: file
+    - name: labo_bouton
+      label: Bouton « Télécharger le cahier »
+      type: string
     - name: appel_titre
       label: Titre de l'appel à l'action
       type: string

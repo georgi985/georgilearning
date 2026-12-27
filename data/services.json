@@ -151,6 +151,8 @@
       }
     ],
     "labo_note": "Ce laboratoire est un environnement de test personnel : aucune donnée de client n'y est utilisée.",
+    "labo_pdf": "/assets/labs/Cahier-de-labs-Wazuh.pdf",
+    "labo_bouton": "Télécharger le cahier de labs (PDF, 105 pages)",
     "appel_titre": "Un projet ?",
     "appel_texte": "Décrivez votre besoin : je vous réponds avec une proposition adaptée à votre taille et à votre secteur.",
     "bouton_contact": "Me contacter"
@@ -307,6 +309,8 @@
       }
     ],
     "labo_note": "This lab is a personal test environment: no client data is used in it.",
+    "labo_pdf": "/assets/labs/Cahier-de-labs-Wazuh.pdf",
+    "labo_bouton": "Download the lab book (PDF, 105 pages, in French)",
     "appel_titre": "A project?",
     "appel_texte": "Describe your needs: I will reply with a proposal suited to your size and industry.",
     "bouton_contact": "Contact me"
