@@ -25,5 +25,12 @@ SIGEN([
 ["DMS", "Database Migration Service", "AWS service that migrates a database to AWS with little downtime.", "The on-premises Oracle database is migrated to RDS with DMS."],
 ["TAM", "Technical Account Manager", "AWS engineer assigned to an Enterprise support customer, who advises and coordinates.", "The TAM helps the bank prepare for a load peak."],
 ["JSON", "JavaScript Object Notation", "Structured text format used, among others, to write AWS IAM policies.", "A JSON policy allows reading an S3 bucket."],
-["NoSQL", "Not only SQL", "Family of databases that do not use the classic relational model (key-value, documents…).", "DynamoDB is a key-value NoSQL database."]
+["NoSQL", "Not only SQL", "Family of databases that do not use the classic relational model (key-value, documents…).", "DynamoDB is a key-value NoSQL database."],
+["CCSP", "Certified Cloud Security Professional", "ISC2 certification on cloud security: architecture, data, infrastructure, applications, operations, legal.", "A security manager earns CCSP before leading the bank's move to the cloud."],
+["CCSK", "Certificate of Cloud Security Knowledge", "Cloud Security Alliance certificate on core cloud security knowledge.", "CCSK can replace one year of experience for CCSP."],
+["STAR", "Security, Trust, Assurance and Risk", "Public Cloud Security Alliance registry where providers publish their cloud security self-assessments or certifications.", "Before signing, the customer checks the provider's STAR listing."],
+["BYOK", "Bring Your Own Key", "The customer generates its own encryption key and entrusts it to the cloud provider's key management service.", "The bank imports its key into KMS to encrypt its backups."],
+["HYOK", "Hold Your Own Key", "Encryption keys stay with the customer (for example in an on-premises HSM); the provider never holds them.", "The most sensitive data is encrypted with a key kept in the company's data centre."],
+["IRM", "Information Rights Management", "Rights (read, print, copy, expiry) stay attached to the document wherever it goes.", "A report sent to a partner can no longer be opened after 30 days."],
+["SSDLC", "Secure Software Development Life Cycle", "Software development lifecycle building security into every stage: requirements, design, code, testing, deployment, operations.", "The team models threats at design time, as its SSDLC requires."]
 ]);
