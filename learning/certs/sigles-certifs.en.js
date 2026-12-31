@@ -12,5 +12,7 @@ SIGEN([
 ["IPE", "Information Produced by the Entity", "Report or extract provided by the auditee and used as evidence; the auditor must check its completeness and accuracy.", "Before using the list of active accounts, the auditor checks the query that produced it."],
 ["ICAEW", "Institute of Chartered Accountants in England and Wales", "Professional accounting body in England and Wales that awards the ACA title.", "An ACA working in IT audit can sit AAIA."],
 ["OCDE", "Organisation for Economic Co-operation and Development", "International organisation that publishes, among others, principles on trustworthy AI.", "An AI policy cites the OECD principles as its ethical reference.", "OECD"],
-["UNESCO", "United Nations Educational, Scientific and Cultural Organization", "UN agency that adopted a recommendation on the ethics of AI.", "An AI committee draws on the UNESCO recommendation for its principles."]
+["UNESCO", "United Nations Educational, Scientific and Cultural Organization", "UN agency that adopted a recommendation on the ethics of AI.", "An AI committee draws on the UNESCO recommendation for its principles."],
+["SMIA", "Artificial intelligence management system (French: système de management de l'IA)", "Set of policies, objectives, processes and controls to manage AI systems; its requirements are set by ISO/IEC 42001.", "A health company has its AIMS certified, covering its AI patient triage tool.", "AIMS"],
+["MoSCoW", "Must, Should, Could, Won't", "Technique for prioritizing requirements or features into four categories.", "The team ranks e-signature as \"Must\" and dark mode as \"Could\"."]
 ]);
