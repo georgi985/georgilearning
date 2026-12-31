@@ -33,5 +33,16 @@ SIG("Audit, normes, organismes et certifications", [
 ["BYOK", "Bring Your Own Key", "Le client génère sa propre clé de chiffrement et la confie au service de gestion des clés du fournisseur cloud.", "La banque importe sa clé dans le KMS pour chiffrer ses sauvegardes."],
 ["HYOK", "Hold Your Own Key", "Les clés de chiffrement restent chez le client (par exemple dans un HSM sur site) ; le fournisseur ne les détient jamais.", "Les données les plus sensibles sont chiffrées avec une clé gardée dans le centre de données de l'entreprise."],
 ["IRM", "Information Rights Management", "Gestion des droits sur l'information : des droits (lecture, impression, copie, expiration) restent attachés au document où qu'il aille.", "Un rapport envoyé à un partenaire ne peut plus être ouvert après 30 jours."],
-["SSDLC", "Secure Software Development Life Cycle", "Cycle de développement logiciel qui intègre la sécurité à chaque étape : exigences, conception, code, tests, déploiement, exploitation.", "L'équipe modélise les menaces dès la conception, conformément à son SSDLC."]
+["SSDLC", "Secure Software Development Life Cycle", "Cycle de développement logiciel qui intègre la sécurité à chaque étape : exigences, conception, code, tests, déploiement, exploitation.", "L'équipe modélise les menaces dès la conception, conformément à son SSDLC."],
+["PMP", "Project Management Professional", "Certification internationale de gestion de projet délivrée par le PMI.", "Une cheffe de projet passe le PMP pour diriger de grands programmes bancaires."],
+["PMI", "Project Management Institute", "Association internationale de gestion de projet qui publie le PMBOK et délivre le PMP et le CAPM.", "Le PMI publie le contenu de l'examen PMP de juillet 2026."],
+["CAPM", "Certified Associate in Project Management", "Certification d'entrée du PMI, pour débutants ; elle peut remplacer les 35 heures de formation exigées pour le PMP.", "Un jeune diplômé obtient le CAPM avant d'avoir l'expérience du PMP."],
+["PMO", "Project Management Office", "Bureau de gestion de projet : fixe les standards, fournit les modèles et soutient ou pilote les projets.", "Le PMO de la banque impose un modèle de rapport d'avancement."],
+["EVM", "Earned Value Management", "Méthode de la valeur acquise : compare valeur planifiée, valeur acquise et coût réel pour mesurer l'avancement.", "L'EVM montre que le projet est en retard et en dépassement."],
+["CPI", "Cost Performance Index", "Indice de performance des coûts : valeur acquise divisée par coût réel. Inférieur à 1 = dépassement.", "CPI = 0,8 : chaque franc dépensé ne produit que 0,8 franc de valeur."],
+["SPI", "Schedule Performance Index", "Indice de performance des délais : valeur acquise divisée par valeur planifiée. Inférieur à 1 = retard.", "SPI = 0,75 : seul 75 % du travail prévu est fait."],
+["BAC", "Budget at Completion", "Budget total prévu pour le projet.", "BAC = 100 M FCFA."],
+["EAC", "Estimate at Completion", "Coût final prévu du projet, souvent calculé par BAC / CPI.", "Avec un CPI de 0,8, l'EAC passe à 125 M FCFA."],
+["MVP", "Minimum Viable Product", "Produit minimum viable : première version réduite qui permet de tester une idée avec de vrais utilisateurs.", "La banque lance un MVP de paiement mobile auprès de 200 clients."],
+["ESG", "Environnement, social et gouvernance", "Critères qui mesurent l'impact environnemental et social d'une organisation et la qualité de sa gouvernance.", "Le projet réduit sa consommation d'énergie pour respecter les objectifs ESG de l'entreprise."]
 ]);

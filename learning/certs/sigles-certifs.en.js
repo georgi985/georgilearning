@@ -32,5 +32,16 @@ SIGEN([
 ["BYOK", "Bring Your Own Key", "The customer generates its own encryption key and entrusts it to the cloud provider's key management service.", "The bank imports its key into KMS to encrypt its backups."],
 ["HYOK", "Hold Your Own Key", "Encryption keys stay with the customer (for example in an on-premises HSM); the provider never holds them.", "The most sensitive data is encrypted with a key kept in the company's data centre."],
 ["IRM", "Information Rights Management", "Rights (read, print, copy, expiry) stay attached to the document wherever it goes.", "A report sent to a partner can no longer be opened after 30 days."],
-["SSDLC", "Secure Software Development Life Cycle", "Software development lifecycle building security into every stage: requirements, design, code, testing, deployment, operations.", "The team models threats at design time, as its SSDLC requires."]
+["SSDLC", "Secure Software Development Life Cycle", "Software development lifecycle building security into every stage: requirements, design, code, testing, deployment, operations.", "The team models threats at design time, as its SSDLC requires."],
+["PMP", "Project Management Professional", "International project management certification issued by PMI.", "A project manager earns PMP to lead large banking programmes."],
+["PMI", "Project Management Institute", "International project management association that publishes the PMBOK and issues PMP and CAPM.", "PMI publishes the July 2026 PMP exam content."],
+["CAPM", "Certified Associate in Project Management", "PMI's entry-level certification for beginners; it can replace the 35 education hours required for PMP.", "A recent graduate earns CAPM before having PMP experience."],
+["PMO", "Project Management Office", "Office setting standards, providing templates and supporting or directing projects.", "The bank's PMO mandates a status report template."],
+["EVM", "Earned Value Management", "Compares planned value, earned value and actual cost to measure progress.", "EVM shows the project is behind and over budget."],
+["CPI", "Cost Performance Index", "Earned value divided by actual cost. Below 1 = over budget.", "CPI = 0.8: each franc spent produces only 0.8 franc of value."],
+["SPI", "Schedule Performance Index", "Earned value divided by planned value. Below 1 = behind schedule.", "SPI = 0.75: only 75% of planned work is done."],
+["BAC", "Budget at Completion", "Total planned project budget.", "BAC = 100 M FCFA."],
+["EAC", "Estimate at Completion", "Forecast final project cost, often BAC / CPI.", "With a CPI of 0.8, EAC rises to 125 M FCFA."],
+["MVP", "Minimum Viable Product", "First reduced version used to test an idea with real users.", "The bank launches a mobile payment MVP with 200 customers."],
+["ESG", "Environmental, social and governance", "Criteria measuring an organization's environmental and social impact and governance quality.", "The project cuts its energy use to meet the company's ESG goals."]
 ]);
