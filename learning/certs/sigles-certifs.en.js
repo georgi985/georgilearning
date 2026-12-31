@@ -14,5 +14,16 @@ SIGEN([
 ["OCDE", "Organisation for Economic Co-operation and Development", "International organisation that publishes, among others, principles on trustworthy AI.", "An AI policy cites the OECD principles as its ethical reference.", "OECD"],
 ["UNESCO", "United Nations Educational, Scientific and Cultural Organization", "UN agency that adopted a recommendation on the ethics of AI.", "An AI committee draws on the UNESCO recommendation for its principles."],
 ["SMIA", "Artificial intelligence management system (French: système de management de l'IA)", "Set of policies, objectives, processes and controls to manage AI systems; its requirements are set by ISO/IEC 42001.", "A health company has its AIMS certified, covering its AI patient triage tool.", "AIMS"],
-["MoSCoW", "Must, Should, Could, Won't", "Technique for prioritizing requirements or features into four categories.", "The team ranks e-signature as \"Must\" and dark mode as \"Could\"."]
+["MoSCoW", "Must, Should, Could, Won't", "Technique for prioritizing requirements or features into four categories.", "The team ranks e-signature as \"Must\" and dark mode as \"Could\"."],
+["EC2", "Elastic Compute Cloud", "AWS service providing virtual servers (instances) whose operating system the customer manages.", "An online shop rents two EC2 instances for its website."],
+["S3", "Simple Storage Service", "AWS object storage, virtually unlimited and highly durable, organized in buckets.", "Exam papers are stored in an encrypted S3 bucket."],
+["EBS / EFS", "Elastic Block Store / Elastic File System", "EBS: block disk attached to an EC2 instance. EFS: file system shared by several instances.", "A server's system disk is on EBS; the folder shared by three servers is on EFS."],
+["VPC", "Virtual Private Cloud", "Isolated network in the cloud, split into public and private subnets.", "The database sits in a private subnet of the VPC."],
+["RDS", "Relational Database Service", "AWS service managing relational databases (MySQL, PostgreSQL…): patching, backups, high availability.", "The payroll application uses a PostgreSQL database on RDS."],
+["SQS / SNS", "Simple Queue Service / Simple Notification Service", "SQS: message queues between components. SNS: sending notifications to many subscribers.", "Orders go through an SQS queue; SNS emails the team on error."],
+["ECS / EKS", "Elastic Container Service / Elastic Kubernetes Service", "AWS services to run containers; EKS uses Kubernetes.", "The application is split into containers run on ECS."],
+["DMS", "Database Migration Service", "AWS service that migrates a database to AWS with little downtime.", "The on-premises Oracle database is migrated to RDS with DMS."],
+["TAM", "Technical Account Manager", "AWS engineer assigned to an Enterprise support customer, who advises and coordinates.", "The TAM helps the bank prepare for a load peak."],
+["JSON", "JavaScript Object Notation", "Structured text format used, among others, to write AWS IAM policies.", "A JSON policy allows reading an S3 bucket."],
+["NoSQL", "Not only SQL", "Family of databases that do not use the classic relational model (key-value, documents…).", "DynamoDB is a key-value NoSQL database."]
 ]);
